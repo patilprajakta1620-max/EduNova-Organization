@@ -27,7 +27,7 @@ function Footer() {
         </div>
         <div>
           <h3>Contact Info</h3>
-          <ul style={{ listStyle: 'none', padding: 0 }}>
+          <ul style={{ listStyle: 'none', padding: 0, color: 'white' }}>
             <li style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}><FaEnvelope /> info@edunova.com</li>
             <li style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}><FaPhoneAlt /> +91 8636547896</li>
             <li style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}><FaMapMarkerAlt /> 123 Learning Street, Education City, Noida, Uttar Pradesh 201301</li>
